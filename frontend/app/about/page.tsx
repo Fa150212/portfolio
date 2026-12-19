@@ -37,22 +37,22 @@ export default function AboutPage() {
 
   const parcours = [
     {
-      year: "2022",
+      year: "2025",
       title: "Licence Communication Digitale",
       description:
         "Stratégie digitale, création de contenus, branding et gestion de projets numériques.",
-    },
-    {
-      year: "2023",
-      title: "Développement Web Fullstack",
-      description:
-        "Création d’applications web modernes avec Next.js, Node.js et bases de données.",
     },
     {
       year: "2024",
       title: "Portfolio & Projets Clients",
       description:
         "Conception de plateformes digitales, UI/UX design et déploiement cloud.",
+    },
+    {
+      year: "2023",
+      title: "Développement Web Fullstack",
+      description:
+        "Création d’applications web modernes avec React.js, Next.js, Node.js et bases de données...",
     },
   ];
 
@@ -65,18 +65,18 @@ export default function AboutPage() {
         "Développement d’applications performantes, dashboards admin et plateformes e-commerce.",
     },
     {
-      year: "2023",
-      role: "Designer Graphique & Content Creator",
-      company: "Projets digitaux",
-      description:
-        "Création de visuels marketing et identité de marque avec Canva & Adobe Suite.",
-    },
-    {
       year: "2022",
       role: "Stagiaire Communication Digitale",
       company: "Entreprise locale",
       description:
         "Community management, campagnes marketing et optimisation SEO.",
+    },
+    {
+      year: "2022",
+      role: "Designer Graphique & Content Creator",
+      company: "Projets digitaux",
+      description:
+        "Création de visuels marketing et identité de marque avec Canva & Adobe Suite.",
     },
   ];
 
@@ -84,42 +84,6 @@ export default function AboutPage() {
     <div className="min-h-screen bg-gradient-to-b from-zinc-50 to-white dark:from-black dark:to-zinc-900 text-gray-900 dark:text-white">
 
       {/* HERO */}
-      {/* <section className="py-24 px-6 md:px-20 flex flex-col md:flex-row items-center gap-16">
-        <div className="flex-1 flex justify-center">
-          <div className="relative">
-            <Image
-              src="/fgprofil.png"
-              alt="Fatou portrait"
-              width={320}
-              height={320}
-              className="rounded-full object-cover border-4 border-blue-500 shadow-2xl"
-            />
-            <div className="absolute -bottom-4 -right-4 bg-blue-600 text-white px-4 py-2 rounded-full text-sm shadow-lg">
-              Disponible freelance
-            </div>
-          </div>
-        </div>
-
-        <div className="flex-1 space-y-6">
-          <h1 className="text-5xl md:text-6xl font-extrabold leading-tight">
-            Bonjour, je suis <span className="text-blue-600">Fatou</span>
-          </h1>
-
-          <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-            Développeuse Web & Spécialiste en Communication Digitale.  
-            Je conçois des expériences numériques modernes, performantes et orientées résultats.
-          </p>
-
-          <div className="flex flex-wrap gap-4">
-            <button className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg shadow-lg transition">
-              Voir mes projets
-            </button>
-            <button className="border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white px-6 py-3 rounded-lg transition">
-              Télécharger CV
-            </button>
-          </div>
-        </div>
-      </section> */}
       <section className="py-24 px-6 md:px-20 flex flex-col-reverse md:flex-row items-center gap-16">
       
       {/* TEXTE */}
